@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎓 dokguru Voice
+# 🎓 dokguru
 
 ### *Intelligent Document Analysis with Multilingual Voice Interface*
 
